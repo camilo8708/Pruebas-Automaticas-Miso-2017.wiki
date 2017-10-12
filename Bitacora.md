@@ -55,4 +55,15 @@ Cambio de aplicación de Android de Dolibarr a OPENSHOP.io.
 * Pruebas de Jmetter a Dolibarr modulo REST
 * Análisis de LightHouse
 
+# 10 - 13 de septiembre de 2017:
+* Preparación informe ciclo uno
 
+# 16 de septiembre de 2017:
+* Definición estrategia de pruebas cruzadas
+
+# 17 - 20 de septiembre de 2017:
+* Pruebas exploratorias
+   * Calendula
+   * DoliDroid
+   * EmmaLabs
+   * Silectric
