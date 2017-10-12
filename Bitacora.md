@@ -62,8 +62,28 @@ Cambio de aplicación de Android de Dolibarr a OPENSHOP.io.
 * Definición estrategia de pruebas cruzadas
 
 # 17 - 20 de septiembre de 2017:
-* Pruebas exploratorias
+* Pruebas cruzadas exploratorias
    * Calendula
    * DoliDroid
    * EmmaLabs
    * Silectric
+
+# 16 - 17 de septiembre de 2017:
+* Pruebas cruzadas Monkey Test
+   * Calendula
+   * DoliDroid
+   * Silectric
+
+# 20 - 23 de septiembre de 2017:
+* Definición estrategia de pruebas cruzadas
+
+# 24 - 27 de septiembre de 2017:
+* Pruebas cruzadas exploratorias
+   * Tappsi
+   * Mercadini
+   * Telegram
+
+# 27 - 30 de septiembre de 2017:
+* Pruebas cruzadas Monkey Test
+   * Tappsi
+   * Mercadini
