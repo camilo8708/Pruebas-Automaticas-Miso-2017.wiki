@@ -88,6 +88,20 @@ Cambio de aplicación de Android de Dolibarr a OPENSHOP.io.
    * Tappsi
    * Mercadini
 
+# 01 - 15 de Octubre de 2017:
+*Dolibar
+  * Rippers ad-hoc con Cypress.io Random Testing con gremlins.js Random Testing Chrome Monkey Testing
+  * E2E con Cypress.io diferentes tamaños de pantalla
+  * Compatibilidad de browser con Browser Shots
+
+*OpenShop.io
+  * Firebase Test Lab
+  * Monkey Testing
+
+*K-9 Mail
+  * Firebase Test Lab
+  * Monkey Testing
+
 # 16 - 18 de Octubre de 2017:
 * Preparación informe ciclo dos
 
